@@ -4,7 +4,7 @@
 - [UI 설계]()
 
 ## 기술 스택
-- [프론트엔드 기술 스택]()
+- [프론트엔드 기술 스택](https://github.com/xiu0327/2023-refrigerator-recipe/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [백엔드 기술 스택]()
 
 ## 👨🏻‍💻👩🏻‍💻 팀문화
